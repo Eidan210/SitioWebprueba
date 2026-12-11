@@ -1,14 +1,35 @@
-# Portafolio personal v1 — HTML y CSS
+<div align="center">
+
+<a href="https://eidan210.github.io/SitioWebprueba/">
+  <img src="docs/assets/banner.svg" alt="Portafolio personal v1" width="100%"/>
+</a>
+
+<br/>
+
+[![Demo en vivo](https://img.shields.io/badge/demo-GitHub_Pages-1E3A8A?style=for-the-badge&logo=githubpages&logoColor=white)](https://eidan210.github.io/SitioWebprueba/)
+![HTML5](https://img.shields.io/badge/HTML5-1E3A8A?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-variables_·_transiciones-1E3A8A?style=for-the-badge&logo=css&logoColor=white)
+![Font Awesome](https://img.shields.io/badge/Font_Awesome-iconos-1E3A8A?style=for-the-badge&logo=fontawesome&logoColor=white)
+
+**Mi primer portafolio web, hecho solo con HTML y CSS.**<br/>
+Perfil, tecnologías y proyectos sobre un diseño oscuro.
+
+[El problema](#el-problema) ·
+[Tecnologías](#tecnologías) ·
+[Funciones clave](#funciones-clave) ·
+[Evidencias](#evidencias) ·
+[Instalación y uso](#instalación-y-uso) ·
+[Aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Sobre el proyecto
 
 Mi primer portafolio web, hecho solo con **HTML5** y **CSS3**: perfil con foto y presentación, tecnologías que manejo y una selección de proyectos, sobre un diseño oscuro con degradado azul y naranja. Lo construí en mayo de 2026, al empezar mi formación.
 
 Esta es la **copia publicada en GitHub Pages** del sitio de [`Sitioweb`](https://github.com/Eidan210/Sitioweb). Su `index.html` busca las imágenes en una carpeta `assets/`.
-
-[![Demo en vivo](https://img.shields.io/badge/demo-GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://eidan210.github.io/SitioWebprueba/)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-variables_·_transiciones-1572B6?style=flat-square&logo=css&logoColor=white)
-![Font Awesome](https://img.shields.io/badge/Font_Awesome-iconos-528DD7?style=flat-square&logo=fontawesome&logoColor=white)
-![Último commit](https://img.shields.io/github/last-commit/Eidan210/SitioWebprueba?style=flat-square&label=último%20commit)
 
 ![Portafolio personal](docs/portafolio.webp)
 
@@ -71,6 +92,7 @@ SitioWebprueba/
 - **Dar vida a una interfaz sin JavaScript** con transiciones, `:hover` y `backdrop-filter`.
 - **Lección para la siguiente versión:** revelar el contenido con `body:hover` deja las secciones ocultas en móviles, donde no hay cursor. Mi portafolio actual ([portafolio-junior](https://github.com/Eidan210/portafolio-junior)) muestra el contenido por defecto y anima solo como mejora.
 
----
-
-Desarrollado por **Eidan Alexander Carreño** ([@Eidan210](https://github.com/Eidan210)).
+<div align="center">
+<br/>
+<sub>Desarrollado por <b>Eidan Alexander Carreño</b> (<a href="https://github.com/Eidan210">@Eidan210</a>) · <a href="https://eidan210.github.io/portafolio-junior/">Ver mi portafolio</a></sub>
+</div>
