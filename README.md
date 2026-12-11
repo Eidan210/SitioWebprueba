@@ -49,11 +49,18 @@ Para buscar mis primeras oportunidades necesitaba una página que me presentara:
 
 ## Funciones clave
 
+<img src="docs/assets/features.svg" alt="Menú, perfil, tecnologías y proyectos" width="100%"/>
+
+<details>
+<summary><b>Ver todas las funciones</b></summary>
+
 - **Menú fijo** con anclas a *Perfil*, *Tecnologías* y *Proyectos*, y subrayado animado al pasar el cursor.
 - **Tarjeta de perfil:** foto y presentación que se despliega con una transición, más etiquetas de especialidad (Frontend, Python y JSON, UI, Git y GitHub).
 - **Tecnologías:** logos de HTML, CSS, Python, GitHub y Git con efectos al pasar el cursor.
 - **Proyectos:** tarjetas con icono, descripción y etiquetas (gestor de gastos en Python, dashboards en HTML y CSS, control de versiones con Git).
 - **Revelado con CSS puro:** las secciones aparecen con una transición en cuanto el cursor entra en la página (`body:hover`), sin JavaScript.
+
+</details>
 
 ## Evidencias
 
